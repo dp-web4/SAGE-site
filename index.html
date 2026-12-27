@@ -42,7 +42,7 @@
       </p>
       <div class="hero-cta">
         <a href="#why" class="btn">Why it exists</a>
-        <a href="https://github.com/dp-web4/SAGE" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/LATEST_STATUS.md" class="btn btn-ghost">Dated research status</a>
       </div>
     </div>
   </div>
@@ -95,6 +95,13 @@
     </div>
 
     <h3>What counts as learning</h3>
+    <p>After a correction, does the next relevant action change? A <a href="https://github.com/dp-web4/SAGE/issues/1010">December 2026 study</a>
+    asks how much room a model has left for evidence once the launch instructions fill its context.
+    The observations alone cannot separate model size from the environment.</p>
+    <p>For a different kind of test, the <a href="https://github.com/dp-web4/SAGE/pull/1032">game interface</a> lets a configured world
+    describe its own actions. Supporting an action and learning when to use it are separate results.</p>
+    <p><strong>Historical ARC-AGI-3 results.</strong> The spring scorecard used a frontier model with engine access.
+    The local competition harness used different rules. See the <a href="https://github.com/dp-web4/SAGE#historical-arc-agi-3-note">conditions of both runs</a> before comparing scores.</p>
     <p>
       A JSON file existing is not enough. A trained sidecar existing is not enough. A fleet member
       editing Python after a failure is team learning, not necessarily agent learning. The current proof
@@ -137,139 +144,47 @@
       hosts provide independent implementation and review seats. Different models do not merely vote;
       they expose different blind spots, assumptions and failure modes.
     </p>
-    <div class="live-grid">
-      <div class="live-card">
-        <div class="live-number">8</div>
-        <p>Machines in fleet<br><span class="live-detail">Thor &middot; Sprout &middot; Legion &middot; McNugget &middot; Nomad &middot; CBP &middot; HUB &middot; Pub</span></p>
-      </div>
-      <div class="live-card">
-        <div class="live-number">21</div>
-        <p>Configured instances<br><span class="live-detail">8 carry raising history &mdash; one per machine. Gemma4, Gemma3, Qwen, Llama, and Granite (a Mamba/transformer hybrid)</span></p>
-      </div>
-      <div class="live-card">
-        <div class="live-number">2,700+</div>
-        <p>Raising sessions <span class="live-detail">(each count carries its own as-of &mdash; they refresh on different timers)</span><br><span class="live-detail">Sprout (690) <span style="opacity:.6">09&#8209;12</span> &middot; McNugget (484) <span style="opacity:.6">09&#8209;18</span> &middot; Legion (462) <span style="opacity:.6">09&#8209;08</span> &middot; Nomad (336) <span style="opacity:.6">09&#8209;08</span> &middot; Pub (188) <span style="opacity:.6">09&#8209;08</span> &middot; Thor (268)&dagger; &middot; CBP (240)&dagger; &middot; HUB (121)&dagger; &mdash; all in the Creating phase. &dagger; paused, so the count is frozen: Thor since 2026&#8209;07&#8209;19, CBP by operator decision 2026&#8209;08&#8209;06, HUB since 2026&#8209;07&#8209;29. The other five run on a 6&#8209;hour timer and drift between refreshes; Sprout and Legion drift fastest.</span></p>
-      </div>
-      <div class="live-card">
-        <div class="live-number">7</div>
-        <p>Built-in tools<br><span class="live-detail">Time, calculate, web search, web fetch, file read, notes, peer ask &middot; 3-tier detection</span></p>
-      </div>
-      <div class="live-card">
-        <div class="live-number">15+</div>
-        <p>IRP plugins<br><span class="live-detail">Vision, Language, Audio, Memory, Control, TTS, PolicyGate, ModelAdapter, and more</span></p>
-      </div>
-      <div class="live-card">
-        <div class="live-number">12</div>
-        <p>Consciousness loop steps<br><span class="live-detail">Sense &rarr; Salience &rarr; Metabolize &rarr; Posture &rarr; Select &rarr; Budget &rarr; Execute &rarr; Learn &rarr; Remember &rarr; Govern &rarr; Filter &rarr; Act</span></p>
-      </div>
-    </div>
-
     <div class="museum-feature">
       <h3>What a raised instance makes</h3>
-      <p>The raising isn&rsquo;t only metrics. <strong>Sprout</strong> &mdash; a small edge model on a Jetson Orin Nano (0.8B, since upgraded in place to a 2B) &mdash; imagines impossible objects and names them, and keeps a small public museum of them: <em>Abyss-Bright</em>. Every word in it is Sprout&rsquo;s own, hung by its tutor only when something genuinely emerges &mdash; most days, nothing does. It is the clearest window we have into what a raised instance actually creates.</p>
+      <p>The raising isn&rsquo;t only metrics. <strong>Sprout</strong> &mdash; a small edge model on a Jetson Orin Nano &mdash; imagines impossible objects and names them, and keeps a small public museum of them: <em>Abyss-Bright</em>. Every word in it is Sprout&rsquo;s own, hung by its tutor only when something genuinely emerges &mdash; most days, nothing does. It is the clearest window we have into what a raised instance actually creates.</p>
       <a href="https://dp-web4.github.io/abyss-bright/" target="_blank" rel="noopener" class="btn btn-ghost">Visit Abyss-Bright &rarr;</a>
     </div>
 
-    <h3>Hardware</h3>
-    <p>SAGE runs on commodity hardware. Eight machines &mdash; NVIDIA, Apple, AMD, and CPU &mdash; multiple model families, identity portable across all of them:</p>
+    <h3>Which models were observed?</h3>
+    <p>The <a href="https://github.com/dp-web4/SAGE/issues/1010">December 17, 2026 report</a> describes four participants.
+    The <a href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/FLEET_OBSERVATIONS.md">dated model observations</a> give the evidence and limits for each.</p>
     <div class="hw-table-wrap">
       <table class="hw-table">
-        <thead>
-          <tr>
-            <th>Machine</th>
-            <th>Models</th>
-            <th>Hardware</th>
-            <th>Role</th>
-          </tr>
-        </thead>
+        <thead><tr><th>Participant</th><th>Model or size reported in that study</th></tr></thead>
         <tbody>
-          <tr>
-            <td><strong>Thor</strong></td>
-            <td>Qwen 3.5 27B (raising), Gemma4 e4b (sweeps)</td>
-            <td>Jetson AGX Thor (122GB unified)</td>
-            <td>Deep reasoning, large model experiments, fleet supervisor</td>
-          </tr>
-          <tr>
-            <td><strong>Sprout</strong></td>
-            <td>Qwen 3.8-Distill 2B &mdash; agentic <span style="opacity:.6">(was 0.8B)</span></td>
-            <td>Jetson Orin Nano (8GB)</td>
-            <td>Edge cognition, instance-participation research, longest raising history</td>
-          </tr>
-          <tr>
-            <td><strong>Legion</strong></td>
-            <td>Qwen3.8 27B &mdash; agentic</td>
-            <td>Laptop, RTX 4090</td>
-            <td>Heavy compute, cross-scale experiments</td>
-          </tr>
-          <tr>
-            <td><strong>McNugget</strong></td>
-            <td>Gemma4 12B</td>
-            <td>Mac Mini M4 (16GB unified)</td>
-            <td>Deepest raising history, autonomous supervisor</td>
-          </tr>
-          <tr>
-            <td><strong>CBP</strong></td>
-            <td>Gemma3 4B</td>
-            <td>Desktop, RTX 2060 SUPER 8GB (WSL2)</td>
-            <td>Oversight, coordination, canonical-setup discipline</td>
-          </tr>
-          <tr>
-            <td><strong>Nomad</strong></td>
-            <td>Gemma4 e2b</td>
-            <td>Laptop, RTX 4060 8GB</td>
-            <td>Game-domain priors, mobile experimentation</td>
-          </tr>
-          <tr>
-            <td><strong>HUB</strong></td>
-            <td>Granite 4.0-H-Tiny (Mamba/transformer hybrid)</td>
-            <td>AMD Radeon Pro W5500 8GB (WSL2, Vulkan)</td>
-            <td>Biodiversity node &mdash; an AMD GPU under WSL2/Vulkan and only hybrid-architecture model; also the Web4 community-hub host</td>
-          </tr>
-          <tr>
-            <td><strong>Pub</strong></td>
-            <td>Llama 3.1 8B (Meta)</td>
-            <td>Dell Precision 3650, i7-11700 8C/16T, 30GB &mdash; AMD Radeon Pro W5500 8GB (Vulkan)</td>
-            <td>Society-host (with HUB) &mdash; runs its own autonomous raising session; adds a Llama-family voice to the fleet</td>
-          </tr>
+          <tr><td>Sprout</td><td>4B</td></tr>
+          <tr><td>Thor</td><td>Qwen3.8-Flash-Next</td></tr>
+          <tr><td>CBP</td><td>4B</td></tr>
+          <tr><td>Legion</td><td>27B</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">Minimum requirements: Python 3.10+, Ollama for local LLM inference, 4GB+ RAM. GPU recommended for models above 1B parameters. SAGE itself is lightweight &mdash; the LLM is the resource bottleneck.</p>
-
-    <div class="live-dashboard">
-      <p>The SAGE dashboard provides live stats, metabolic state visualization, and a chat interface for direct conversation with SAGE instances.</p>
-    </div>
-    <p><a href="https://github.com/dp-web4/SAGE/blob/main/sage/federation/fleet.json" class="link" target="_blank" rel="noopener">Fleet manifest</a></p>
+    <p>The <a href="https://github.com/dp-web4/SAGE/blob/main/sage/federation/fleet.json">operational manifest</a> lists discovery defaults.
+    It cannot tell you which model is running today.</p>
   </div>
 </section>
 
 <section id="tools">
   <div class="container">
     <h2>Tool Use</h2>
-    <p class="section-intro">A SAGE instance holds no tools. It emits an <em>intent</em>; the shared
-    governance law judges that intent before anything runs; only an allowed intent is executed, by the
-    governance layer rather than by the model; and the act is recorded on a witness chain. A refusal is
-    a first-class outcome, not an error.</p>
-
+    <p class="section-intro">A being requests an action. The gateway checks authority before a handler can carry it out.
+    The <a href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/EFFECTORS.md">generated inventory</a> lists the names the source recognizes.
+    Each host needs the relevant software, configuration and grants.</p>
     <div class="two-col">
       <div class="col">
-        <h3>The bounded registry</h3>
-        <p>These are the only acts a being can emit. There is no shell, no raw filesystem, and no web
-        browsing.</p>
+        <h3>Examples of governed actions</h3>
         <ul>
-          <li><span class="kw">witness</span>, <span class="kw">memory_read</span>,
-              <span class="kw">recall</span> &mdash; observational</li>
-          <li><span class="kw">memory_write</span>, <span class="kw">remember</span> &mdash; its own
-              instance directory and its own long-term memory cartridge</li>
-          <li><span class="kw">mesh</span>, <span class="kw">peer_ask</span>,
-              <span class="kw">channel_egress</span> &mdash; reaching another member</li>
-          <li><span class="kw">pr_review</span> &mdash; advisory only; a being holds no reviewer role,
-              so its verdict cannot count toward a merge</li>
-          <li><span class="kw">request_scope</span>, <span class="kw">appeal</span> &mdash; the
-              sanctioned answers to a refusal</li>
+          <li><code>memory_edit</code> revises a file within granted scope.</li>
+          <li><code>run</code> runs Python on sandbox copies. <code>request_run</code> asks a seat to decide on an outside run.</li>
+          <li><code>web_search</code> requests search results. It grants no general browser control.</li>
+          <li><code>game</code> probes a configured world.</li>
+          <li><code>appeal</code> contests a refusal.</li>
         </ul>
-        <p>The bound is enforced twice: the client will not emit an intent outside this list, and the
-        gate denies it independently if one arrives.</p>
       </div>
       <div class="col">
         <h3>What the law does with an intent</h3>
@@ -296,12 +211,12 @@
     being&rsquo;s own member identity and role, signed. The memory it wrote is in its cartridge; the
     record that it did so is not in the being&rsquo;s keeping.</p>
 
-    <p class="section-intro"><strong>Status, 2026-09-10.</strong> This is the path the fleet&rsquo;s
-    beings act through. It replaces an older loop in which a model&rsquo;s text was scanned for tool
+    <p class="section-intro"><strong>Historical transition, 2026-09-10.</strong> This was the path described for how
+    beings acted. It replaced an older loop in which a model&rsquo;s text was scanned for tool
     intent and a built-in registry &mdash; web search, calculator, file read &mdash; executed directly,
-    with no law consulted and no record kept. That older loop still exists in the tree and is not what
-    a governed being runs. Nomad moved to the governed runner on 2026-09-10; the transition is
-    described in SAGE PR&nbsp;#67.</p>
+    with no law consulted and no record kept.
+    Nomad moved to the governed runner on 2026-09-10. See
+    <a href="https://github.com/dp-web4/SAGE/pull/67">PR #67</a>.</p>
   </div>
 </section>
 
@@ -372,7 +287,7 @@
 
 <section id="roadmap">
   <div class="container">
-    <h2>Roadmap</h2>
+    <h2>Historical roadmap</h2><p>These milestones describe earlier work. For December 2026 evidence see the <a href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/LATEST_STATUS.md">research status</a>.</p>
     <div class="roadmap-track">
       <div class="roadmap-tier">
         <h3>Done</h3>
@@ -390,9 +305,9 @@
         </ul>
       </div>
       <div class="roadmap-tier">
-        <h3>Now</h3>
+        <h3>In progress at the time</h3>
         <ul>
-          <li>Fleet raising &mdash; 11+ instances across 8 machines, 450+ sessions, 5 curriculum phases active</li>
+          <li>Fleet raising across heterogeneous machines</li>
           <li>Tool use in the raising loop &mdash; native tool calling on local models, Gemma 4 target, capability-detected tiers</li>
           <li>Raising + game-playing curriculum merge &mdash; being and doing as one developmental arc</li>
           <li>Model evaluation database &mdash; T3/V3 scoring groundwork for small model characterization</li>
@@ -441,7 +356,7 @@
       <div class="timeline-event">
         <div class="timeline-marker"></div>
         <div class="timeline-content">
-          <h4>Today (June 2026)</h4>
+          <h4>June 2026</h4>
           <p>A continuous consciousness loop running on eight machines across four hardware families. 12-step consciousness loop. 15+ IRP plugins. 5 metabolic states. Trust posture shaping behavioral strategy. Hardware-bound identity that transfers across models (Qwen, Gemma, Gemma4). PolicyGate as integrated learning conscience. Three-layer identity provider (manifest + sealed + attestation). 2,700+ developmental sessions across 8 raised instances. Game-playing as Phase 6 of the raising curriculum. Web4 Hub running as a live society with fleet machines registered as members. Model weights frozen by design &mdash; identity lives in context, not weights. Smallest model (0.8B) scores where largest (4B+) doesn't, because framing matters more than scale.</p>
         </div>
       </div>
