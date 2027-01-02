@@ -1,0 +1,14 @@
+# SAGE: Situation-Aware Governance Engine
+
+> Persistent local AI under identity, memory, trust and governance, studied through what it actually does. Research-stage.
+
+This site is the explainer. The repository is the source of truth, and the dated status page says what was true when.
+
+- [Research status, dated](https://github.com/dp-web4/SAGE/blob/main/sage/docs/LATEST_STATUS.md): start here for anything current
+- [Repository](https://github.com/dp-web4/SAGE)
+- [Explainer](https://sage-site-murex.vercel.app/): overview, with a historical roadmap
+- [Web4](https://github.com/dp-web4/web4): the identity and trust framework SAGE uses
+
+Notes for readers:
+- The 12-step loop and the session counts in the roadmap are from June 2026 and earlier.
+- SAGE currently seals identity keys in software. Hardware roots are a longer-term goal.
