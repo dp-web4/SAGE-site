@@ -11,4 +11,4 @@ This site is the explainer. The repository is the source of truth, and the dated
 
 Notes for readers:
 - The 12-step loop and the session counts in the roadmap are from June 2026 and earlier.
-- SAGE currently seals identity keys in software. Hardware roots are planned.
+- SAGE currently seals identity keys in software. Hardware roots are a longer-term goal.
